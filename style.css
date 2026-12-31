@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: "Hanken";
+    src: url("assets/fonts/HankenGrotesk-VariableFont_wght.ttf");
+}
+body {
+    background-color: #eaf0ff;
+    font-family: "Hanken", Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    width: 700px;
+    display: flex;
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+}
+.result {
+    width: 50%;
+    padding: 35px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(#7857ff, #2e2be9);
+}
+.result h2 {
+    color: #d0caff;
+}
+.circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: linear-gradient(#4e21ca, transparent);
+    margin: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.circle h1 {
+    font-size: 65px;
+}
+.circle p {
+    color: #d0caff;
+}
+.great {
+    color: white;
+    font-size: 30px;
+}
+.description {
+    margin-top: 15px;
+    color: #d0caff;
+    line-height: 1.5;
+}
+.summary {
+    width: 50%;
+    padding: 35px;
+}
+.summary h2 {
+    margin-bottom: 25px;
+}
+.box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+.box div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.box img {
+    width: 20px;
+}
+.box p {
+    color: black;
+}
+.reaction {
+    background-color: #fff0f0;
+    color: #ff5757;
+}
+.memory {
+    background-color: #fff7e5;
+    color: #ffb01f;
+}
+.verbal {
+    background-color: #e7f9f4;
+    color: #00bd91;
+}
+.visual {
+    background-color: #eeeeff;
+    color: #1125d4;
+}
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 25px;
+    background-color: #303b59;
+    color: white;
+    font-size: 16px;
+}
+@media (max-width: 600px) {
+    body {
+        display: block;
+        background-color: white;
+    }
+    .container {
+        width: 100%;
+        flex-direction: column;
+        border-radius: 0;
+    }
+    .result {
+        width: 100%;
+        padding: 25px;
+        border-radius: 0 0 30px 30px;
+    }
+    .circle {
+        margin: 25px auto;
+    }
+    .summary {
+        width: 100%;
+        padding: 25px 30px;
+    }
+}
